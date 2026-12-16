@@ -8,7 +8,7 @@ Il progetto è stato svolto in coppia: le tre sezioni Pizze, Dolci e Bibite sono
 
 - `index.html`: struttura e contenuto del sito, organizzato in Pizze, Dolci e Bibite.
 - `style.css`: grafica responsive per computer, tablet e smartphone.
-- `images/pizza1.svg`: illustrazione della pizza Diavola.
+- `images/`: illustrazioni SVG per tutte le pizze, i dolci e le bibite del menu.
 
 ## Menu presente in `main`
 
