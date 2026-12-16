@@ -44,6 +44,7 @@ Branch creati durante il lavoro:
 - [PR #8 – risoluzione della modifica concorrente con variante senza zucchero](https://github.com/Leonardogandini-2008/progetto-pizzeria/pull/8)
 
 Tutte le otto Pull Request risultano integrate in `main`.
+https://raw.githack.com/Leonardogandini-2008/progetto-pizzeria/main/index.html?utm_source=chatgpt.com#pizze
 
 ## Procedura completa
 
