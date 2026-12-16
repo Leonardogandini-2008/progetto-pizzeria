@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+<title id="title">Crostata</title><desc id="desc">Illustrazione del dessert crostata.</desc>
+<defs><linearGradient id="plate" x2="0" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#e7ddd0"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-opacity=".2"/></filter></defs>
+<rect width="640" height="420" rx="24" fill="#f4eadb"/><ellipse cx="320" cy="325" rx="190" ry="26" fill="#614d3d" opacity=".12"/>
+<ellipse cx="320" cy="270" rx="205" ry="72" fill="url(#plate)" filter="url(#shadow)"/><ellipse cx="320" cy="255" rx="150" ry="47" fill="#fffaf2"/>
+<path d="M180 250 L225 135 Q320 105 415 135 L460 250 Q320 300 180 250Z" fill="#d79a4e"/><path d="M208 229 L242 152 Q320 127 398 152 L432 229 Q320 264 208 229Z" fill="#ba4534"/><g stroke="#f4d79a" stroke-width="12" stroke-linecap="round"><path d="M240 160 L405 220 M222 190 L370 238 M280 143 L420 194 M400 155 L235 220 M425 187 L275 245"/></g>
+</svg>
