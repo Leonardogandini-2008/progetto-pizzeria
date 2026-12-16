@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+<title id="title">Pizza Marinara</title><desc id="desc">Illustrazione della pizza marinara.</desc>
+<defs><radialGradient id="crust"><stop offset="70%" stop-color="#f8dfa7"/><stop offset="87%" stop-color="#d89a50"/><stop offset="100%" stop-color="#a95e2d"/></radialGradient><filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-opacity=".22"/></filter></defs>
+<rect width="640" height="420" rx="24" fill="#f4eadb"/><ellipse cx="320" cy="215" rx="220" ry="180" fill="#594033" opacity=".14"/>
+<circle cx="320" cy="205" r="170" fill="url(#crust)" filter="url(#shadow)"/><circle cx="320" cy="205" r="148" fill="#b63d2b"/>
+<path d="M190 145 Q240 93 305 116 T450 165 Q470 245 404 290 T250 282 Q175 230 190 145Z" fill="#f3e4bd" opacity=".96"/>
+<circle cx="250" cy="170" r="18" fill="#ad3325"/><circle cx="365" cy="190" r="15" fill="#ad3325"/><circle cx="310" cy="250" r="20" fill="#ad3325"/><circle cx="400" cy="250" r="13" fill="#ad3325"/><circle cx="230" cy="235" r="14" fill="#ad3325"/><circle cx="330" cy="145" r="5" fill="#5f6b35"/><circle cx="285" cy="220" r="5" fill="#5f6b35"/>
+<g fill="#4d693d"><ellipse cx="272" cy="166" rx="10" ry="26" transform="rotate(-35 272 166)"/><ellipse cx="375" cy="235" rx="10" ry="26" transform="rotate(35 375 235)"/><ellipse cx="245" cy="250" rx="9" ry="23" transform="rotate(-22 245 250)"/></g>
+</svg>

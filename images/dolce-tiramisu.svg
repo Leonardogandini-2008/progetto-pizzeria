@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+<title id="title">Tiramisù</title><desc id="desc">Illustrazione del dessert tiramisù.</desc>
+<defs><linearGradient id="plate" x2="0" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#e7ddd0"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-opacity=".2"/></filter></defs>
+<rect width="640" height="420" rx="24" fill="#f4eadb"/><ellipse cx="320" cy="325" rx="190" ry="26" fill="#614d3d" opacity=".12"/>
+<ellipse cx="320" cy="270" rx="205" ry="72" fill="url(#plate)" filter="url(#shadow)"/><ellipse cx="320" cy="255" rx="150" ry="47" fill="#fffaf2"/>
+<path d="M205 245 L235 130 Q320 95 405 130 L435 245 Q320 290 205 245Z" fill="#8f5636"/><path d="M225 175 Q320 210 415 172 L425 207 Q320 250 215 210Z" fill="#e7c89b"/><path d="M232 145 Q320 180 408 145" fill="none" stroke="#fff1d2" stroke-width="16"/><g fill="#5b3528"><circle cx="260" cy="145" r="7"/><circle cx="300" cy="157" r="7"/><circle cx="340" cy="150" r="7"/><circle cx="380" cy="148" r="7"/></g>
+</svg>

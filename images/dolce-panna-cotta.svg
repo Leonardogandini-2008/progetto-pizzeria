@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+<title id="title">Panna cotta</title><desc id="desc">Illustrazione del dessert panna cotta.</desc>
+<defs><linearGradient id="plate" x2="0" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#e7ddd0"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-opacity=".2"/></filter></defs>
+<rect width="640" height="420" rx="24" fill="#f4eadb"/><ellipse cx="320" cy="325" rx="190" ry="26" fill="#614d3d" opacity=".12"/>
+<ellipse cx="320" cy="270" rx="205" ry="72" fill="url(#plate)" filter="url(#shadow)"/><ellipse cx="320" cy="255" rx="150" ry="47" fill="#fffaf2"/>
+<path d="M245 125 Q320 145 395 125 L382 245 Q320 275 258 245Z" fill="#f1e5cc"/><ellipse cx="320" cy="130" rx="75" ry="22" fill="#fff5df"/><path d="M256 130 Q320 157 384 130" fill="none" stroke="#b74955" stroke-width="12"/><g fill="#b74955"><circle cx="290" cy="116" r="13"/><circle cx="320" cy="109" r="13"/><circle cx="350" cy="116" r="13"/></g>
+</svg>

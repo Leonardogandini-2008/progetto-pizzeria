@@ -1,27 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title desc">
-  <title id="title">Pizza Diavola</title>
-  <desc id="desc">Pizza illustrata con pomodoro, mozzarella, salame piccante e peperoncino.</desc>
-  <rect width="320" height="220" rx="14" fill="#f4eadb"/>
-  <circle cx="160" cy="110" r="86" fill="#c88a45"/>
-  <circle cx="160" cy="110" r="76" fill="#f2d5a0"/>
-  <circle cx="160" cy="110" r="66" fill="#bf4636"/>
-  <g fill="#f7e8c7">
-    <circle cx="126" cy="75" r="10"/><circle cx="180" cy="72" r="10"/>
-    <circle cx="151" cy="119" r="11"/><circle cx="198" cy="132" r="10"/>
-    <circle cx="112" cy="139" r="9"/><circle cx="167" cy="163" r="9"/>
-  </g>
-  <g fill="#9d2927" stroke="#681d1b" stroke-width="2">
-    <circle cx="145" cy="91" r="10"/><circle cx="207" cy="101" r="10"/>
-    <circle cx="121" cy="111" r="10"/><circle cx="177" cy="143" r="10"/>
-    <circle cx="145" cy="155" r="9"/><circle cx="188" cy="82" r="8"/>
-  </g>
-  <g fill="#4f6540">
-    <ellipse cx="162" cy="91" rx="4" ry="10" transform="rotate(32 162 91)"/>
-    <ellipse cx="102" cy="116" rx="4" ry="10" transform="rotate(-20 102 116)"/>
-    <ellipse cx="188" cy="169" rx="4" ry="10" transform="rotate(38 188 169)"/>
-  </g>
-  <g fill="#d25a2e">
-    <path d="M225 42 Q240 49 239 61 Q228 57 225 42Z"/>
-    <path d="M83 166 Q97 167 100 179 Q87 180 83 166Z"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+<title id="title">Pizza Diavola</title><desc id="desc">Illustrazione della pizza Diavola con pomodoro, mozzarella e salame piccante.</desc>
+<defs><radialGradient id="crust"><stop offset="70%" stop-color="#f8dfa7"/><stop offset="87%" stop-color="#d89a50"/><stop offset="100%" stop-color="#a95e2d"/></radialGradient><filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-opacity=".22"/></filter></defs>
+<rect width="640" height="420" rx="24" fill="#f4eadb"/><ellipse cx="320" cy="215" rx="220" ry="180" fill="#594033" opacity=".14"/>
+<circle cx="320" cy="205" r="170" fill="url(#crust)" filter="url(#shadow)"/><circle cx="320" cy="205" r="148" fill="#b63d2b"/>
+<path d="M190 145 Q240 93 305 116 T450 165 Q470 245 404 290 T250 282 Q175 230 190 145Z" fill="#f3e4bd" opacity=".96"/>
+<g fill="#a62f28" stroke="#71241f" stroke-width="4"><circle cx="245" cy="155" r="24"/><circle cx="345" cy="140" r="22"/><circle cx="405" cy="205" r="23"/><circle cx="285" cy="230" r="25"/><circle cx="370" cy="270" r="21"/><circle cx="215" cy="240" r="20"/></g>
+<g fill="#4d693d"><ellipse cx="272" cy="166" rx="10" ry="26" transform="rotate(-35 272 166)"/><ellipse cx="375" cy="235" rx="10" ry="26" transform="rotate(35 375 235)"/><ellipse cx="245" cy="250" rx="9" ry="23" transform="rotate(-22 245 250)"/></g>
 </svg>
