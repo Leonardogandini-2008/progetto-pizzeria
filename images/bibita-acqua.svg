@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+<title id="title">Acqua</title><desc id="desc">Illustrazione di acqua.</desc>
+<defs><linearGradient id="glass" x2="1"><stop stop-color="#fff" stop-opacity=".85"/><stop offset=".45" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity=".7"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-opacity=".2"/></filter></defs>
+<rect width="640" height="420" rx="24" fill="#f4eadb"/><ellipse cx="320" cy="340" rx="130" ry="19" fill="#614d3d" opacity=".13"/>
+<path d="M230 85 L410 85 L385 320 Q320 345 255 320Z" fill="#8ccbe8" filter="url(#shadow)"/><path d="M230 85 L410 85 L385 320 Q320 345 255 320Z" fill="url(#glass)" stroke="#d4c6b5" stroke-width="8"/>
+<path d="M243 100 L397 100" stroke="#fff" stroke-width="8" opacity=".8"/>
+<g fill="#fff" opacity=".48"><rect x="270" y="160" width="38" height="48" rx="10" transform="rotate(-15 270 160)"/><rect x="335" y="215" width="38" height="48" rx="10" transform="rotate(12 335 215)"/></g>
+
+</svg>
